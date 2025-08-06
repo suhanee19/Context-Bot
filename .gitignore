@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.env
+*.sqlite3
+*.log
+*.DS_Store
+
+# venv
+venv/
+.env/
+
+# VS Code
+.vscode/
+
+# LangChain / Chroma persistence
+vectorstore/
+data/
